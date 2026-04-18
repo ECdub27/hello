@@ -1,0 +1,21 @@
+go 1.26.2
+
+use (
+	.
+	./01-basics
+	./01-basics/greetings
+	./02-structs
+	./03-pointers
+	./04-goroutines
+	./05-errors
+	./06-cli
+	./07-data
+	./08-rest-api
+	./09-adv-concurrency
+	./10-database
+	./11-testing
+	./12-production
+	./projects/auth-service
+	./projects/background-worker
+	./projects/scraper
+)

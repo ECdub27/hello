@@ -1,0 +1,40 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+/hello
+/main
+
+# Test & coverage
+*.test
+*.out
+coverage.html
+
+# Go workspace & module cache
+go.work.sum
+
+# Data files produced by section 7
+07-data/user.json
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+*.crt
+*.p12
+*.pfx
+secrets/
+config/local.*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
